@@ -13,20 +13,20 @@
 - Check my projects portfolio [here!](https://vichuge.github.io/personal_porfolio/)
 
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=vichuge&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+<!-- [![trophy](https://github-profile-trophy.vercel.app/?username=vichuge&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy) -->
 
 
 <!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=vichuge&show_icons=true&theme=radical" />
 </p> -->
 
-<p align="center"> 
+<!-- <p align="center"> 
   You are visitor number: <br>
   <img src="https://profile-counter.glitch.me/vichuge/count.svg" />
 </p>
 
 <p align="center">
-    <!-- <a href="https://www.linkedin.com/in/victorpachecoflores/">
+    <a href="https://www.linkedin.com/in/victorpachecoflores/">
         <img alt="Follow me" src="https://img.shields.io/badge/-LinkedIn-%23fd1315?style=for-the-badge&logo=linkedin">
     </a>
     <a href="https://twitter.com/Pachecofloresv">
@@ -34,7 +34,7 @@
     </a>
     <a href="mailto:victor.hugo.pacheco.flores@gmail.com">
         <img alt="Contact me" src="https://img.shields.io/badge/-contact%20me-%23fd1315?style=for-the-badge&logo=Mail.Ru">
-    </a> -->
-</p>
+    </a>
+</p> -->
 
 <!--![Victor's stats](https://github-readme-stats.vercel.app/api/wakatime?username=vichuge)-->
